@@ -1,0 +1,7 @@
+{
+  "name": "durable-agent",
+  "description": "Checkpoint every agent step, crash, resume from the exact step",
+  "version": "0.1.0",
+  "author": { "name": "Prajwal Sinha" },
+  "skills": ["./skills/durable-agent"]
+}
