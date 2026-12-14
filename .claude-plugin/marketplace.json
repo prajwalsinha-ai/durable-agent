@@ -1,0 +1,11 @@
+{
+  "name": "durable-agent",
+  "owner": { "name": "Prajwal Sinha" },
+  "plugins": [
+    {
+      "name": "durable-agent",
+      "source": "./",
+      "description": "Durable state machine for AI agents"
+    }
+  ]
+}
